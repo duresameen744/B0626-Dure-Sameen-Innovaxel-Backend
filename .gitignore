@@ -1,0 +1,25 @@
+﻿# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+*.egg-info/
+
+# Database
+*.db
+
+# Node
+node_modules/
+dist/
+build/
+
+# Environment files
+.env
+
+# OS
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/
